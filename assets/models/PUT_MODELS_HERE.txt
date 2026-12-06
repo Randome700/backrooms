@@ -1,0 +1,5 @@
+hooded.glb  <- READY (Terrifying Hooded Horror Woman, optimised: 14k triangles, 1K texture, 1 MB)
+Optional, same folder, same idea (download as glTF/.glb from Sketchfab):
+  nurse.glb   <- Nurse of Horror
+  ghost.glb   <- Ghost Character - 36 Hour Project
+Missing files are skipped. Every model found here joins the hunters in rotation (see src/app/core/game-config.ts).
